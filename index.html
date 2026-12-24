@@ -4,33 +4,46 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>PROJECT PROMETHEUS — Open Source AI for Everyone</title>
-<link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+<meta name="description" content="Open-source AI projects you can run, read and learn from: classic machine learning, neural networks from scratch, RAG, fine-tuning and LLM training.">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://project-prometheus-dkb.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Project Prometheus — Open Source AI for Everyone">
+<meta property="og:description" content="Open-source AI projects you can run, read and learn from: classic machine learning, neural networks from scratch, RAG, fine-tuning and LLM training.">
+<meta property="og:url" content="https://project-prometheus-dkb.vercel.app/">
+<meta property="og:image" content="https://project-prometheus-dkb.vercel.app/assets/images/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="/assets/images/logo.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist+Mono:wght@300;400;500&family=Geist:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="/css/styles.css">
+<noscript><style>.reveal { opacity: 1; transform: none; }</style></noscript>
 </head>
 <body>
 
 <!-- NAV -->
-<nav>
-  <a href="#" class="nav-logo">
+<a class="skip-link" href="#main">Skip to content</a>
+<nav class="site-nav" aria-label="Main">
+  <a href="/" class="nav-logo">
     <span class="fire">
-      <svg class="flame-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <svg class="flame-icon" aria-hidden="true" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
         <path d="M12 2C12 2 8 6 8 10C8 10 6 8 6 6C6 6 3 9 3 14C3 17.87 7.13 21 12 21C16.87 21 21 17.87 21 13C21 7 15 4 15 4C15 4 14 7 12 8C12 8 13 5 12 2ZM12 17C10.34 17 9 15.66 9 14C9 12 11 10.5 12 10C13 10.5 15 12 15 14C15 15.66 13.66 17 12 17Z"/>
       </svg>
     </span>
     Project Prometheus
   </a>
-  <ul class="nav-links">
-    <li><a href="#docs">Docs</a></li>
-    <li><a href="#ecosystem">Ecosystem</a></li>
-    <li><a href="#community">Community</a></li>
-    <li><a href="#" class="badge">v0.0.1</a></li>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navLinks">Menu</button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="/docs/">Docs</a></li>
+    <li><a href="/#ecosystem">Ecosystem</a></li>
+    <li><a href="/#community">Community</a></li>
+    <li><a href="https://github.com/Debkumar-Baksi/PROJECT_PROMETHEUS/commits" class="badge" data-release>v0.0.1</a></li>
     <li><a href="https://github.com/Debkumar-Baksi/PROJECT_PROMETHEUS" class="nav-cta">GitHub ↗</a></li>
   </ul>
 </nav>
 
+<main id="main">
 <!-- HERO -->
 <section class="hero" id="home">
   <div class="hero-eyebrow">Open Source AI Infrastructure</div>
@@ -40,7 +53,7 @@
     and model development accessible to anyone with a computer — regardless of resources.
   </p>
   <div class="hero-actions">
-    <a href="#repositories" class="btn-primary">
+    <a href="/docs/?page=quick-start" class="btn-primary">
       Get Started
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
     </a>
@@ -51,51 +64,54 @@
   </div>
   <div class="hero-stat-bar">
     <div class="stat-item">
-      <span class="stat-number">3</span>
+      <span class="stat-number" id="statStars">3</span>
       <span class="stat-label">GitHub Stars</span>
     </div>
     <div class="stat-divider"></div>
     <div class="stat-item">
-      <span class="stat-number">1</span>
-      <span class="stat-label">Contributors</span>
+      <span class="stat-number" id="statContributors">1</span>
+      <span class="stat-label" id="statContributorsLabel">Contributor</span>
     </div>
     <div class="stat-divider"></div>
     <div class="stat-item">
-      <span class="stat-number">1</span>
-      <span class="stat-label">Countries</span>
+      <span class="stat-number" id="statProjects">6</span>
+      <span class="stat-label">Projects</span>
     </div>
     <div class="stat-divider"></div>
     <div class="stat-item">
-      <span class="stat-number">MIT</span>
+      <span class="stat-number" id="statLicense">MIT</span>
       <span class="stat-label">License</span>
     </div>
   </div>
 </section>
 
 <!-- TICKER -->
-<div class="ticker-wrap">
+<div class="ticker-wrap" aria-hidden="true">
   <div class="ticker-track">
-    <span class="ticker-item">LLM Training <span class="ticker-dot"></span></span>
-    <span class="ticker-item">Model Fine-Tuning <span class="ticker-dot"></span></span>
-    <span class="ticker-item">RLHF Pipeline <span class="ticker-dot"></span></span>
-    <span class="ticker-item">Distributed Training <span class="ticker-dot"></span></span>
-    <span class="ticker-item">Quantization <span class="ticker-dot"></span></span>
-    <span class="ticker-item">LoRA Adapters <span class="ticker-dot"></span></span>
-    <span class="ticker-item">Inference Engine <span class="ticker-dot"></span></span>
-    <span class="ticker-item">Tokenization <span class="ticker-dot"></span></span>
-    <span class="ticker-item">Evaluation Suite <span class="ticker-dot"></span></span>
-    <span class="ticker-item">Dataset Tooling <span class="ticker-dot"></span></span>
-    <!-- duplicate for seamless loop -->
-    <span class="ticker-item">LLM Training <span class="ticker-dot"></span></span>
-    <span class="ticker-item">Model Fine-Tuning <span class="ticker-dot"></span></span>
-    <span class="ticker-item">RLHF Pipeline <span class="ticker-dot"></span></span>
-    <span class="ticker-item">Distributed Training <span class="ticker-dot"></span></span>
-    <span class="ticker-item">Quantization <span class="ticker-dot"></span></span>
-    <span class="ticker-item">LoRA Adapters <span class="ticker-dot"></span></span>
-    <span class="ticker-item">Inference Engine <span class="ticker-dot"></span></span>
-    <span class="ticker-item">Tokenization <span class="ticker-dot"></span></span>
-    <span class="ticker-item">Evaluation Suite <span class="ticker-dot"></span></span>
-    <span class="ticker-item">Dataset Tooling <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Regression <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Classification <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Neural Network From Scratch <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Basic RAG <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Fine-Tuning <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Train Your LLM <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Regression <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Classification <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Neural Network From Scratch <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Basic RAG <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Fine-Tuning <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Train Your LLM <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Regression <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Classification <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Neural Network From Scratch <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Basic RAG <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Fine-Tuning <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Train Your LLM <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Regression <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Classification <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Neural Network From Scratch <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Basic RAG <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Fine-Tuning <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Train Your LLM <span class="ticker-dot"></span></span>
   </div>
 </div>
 
@@ -274,7 +290,7 @@
 
         <div class="terminal-line">
           <span class="prompt">$</span>
-          <span class="cmd">cd prometheus-train</span>
+          <span class="cmd">cd PROJECT_PROMETHEUS</span>
         </div>
 
         <div class="terminal-line">
@@ -299,7 +315,7 @@
 
         <div class="terminal-line">
           <span class="output" style="color:#777">
-            Open source projects: 1
+            Open source projects: <span id="terminalProjects">6</span>
           </span>
         </div>
 
@@ -320,9 +336,9 @@
   </div>
 </div>
 
-<!-- REPOSITORIES -->
-<section id="repositories" class="reveal">
-  <div class="section-label">Repositories</div>
+<!-- ECOSYSTEM -->
+<section id="ecosystem" class="reveal">
+  <div class="section-label">Ecosystem</div>
 
   <h2 class="section-title">
     Open-source projects<br>
@@ -335,11 +351,20 @@
     is open-source, reproducible, and available to anyone.
   </p>
 
-  <div class="ecosystem-list" id="repoList"></div>
+  <div class="eco-toolbar">
+    <label class="search-bar">
+      <span class="sr-only">Search projects</span>
+      <input type="search" id="repoSearch" placeholder="Search projects" autocomplete="off">
+    </label>
+    <span class="eco-count" id="repoCount" role="status"></span>
+  </div>
+  <div class="ecosystem-list" id="repoList">
+    <p class="eco-empty">Loading projects. You can also <a href="https://github.com/Debkumar-Baksi/PROJECT_PROMETHEUS">browse them on GitHub</a>.</p>
+  </div>
 </section>
 
 <!-- COMMUNITY -->
- <section id="community" class="reveal">
+<section id="community" class="reveal">
   <div class="section-label">Get Involved</div>
 
   <h2 class="section-title">
@@ -371,6 +396,7 @@
         href="https://github.com/Debkumar-Baksi/PROJECT_PROMETHEUS"
         class="community-link"
         target="_blank"
+        rel="noopener"
       >
         View repositories →
       </a>
@@ -387,7 +413,7 @@
         ideas behind the code.
       </p>
 
-      <a href="#repositories" class="community-link">
+      <a href="/docs/" class="community-link">
         Start exploring →
       </a>
     </div>
@@ -404,9 +430,8 @@
       </p>
 
       <a
-        href="https://github.com/Debkumar-Baksi/PROJECT_PROMETHEUS/issues"
+        href="/docs/?page=contributing"
         class="community-link"
-        target="_blank"
       >
         Get involved →
       </a>
@@ -426,11 +451,30 @@
         href="https://www.linkedin.com/company/prometheusin"
         class="community-link"
         target="_blank"
+        rel="noopener"
       >
         Visit →
       </a>
     </div>
 
+  </div>
+
+  <div class="live-grid">
+    <div>
+      <h3 class="live-heading">Contributors</h3>
+      <ul class="live-list" id="contributorList"></ul>
+      <a class="community-link" href="https://github.com/Debkumar-Baksi/PROJECT_PROMETHEUS/graphs/contributors" target="_blank" rel="noopener">All contributors →</a>
+    </div>
+    <div>
+      <h3 class="live-heading">Latest activity</h3>
+      <ul class="live-list" id="commitList"></ul>
+      <a class="community-link" href="https://github.com/Debkumar-Baksi/PROJECT_PROMETHEUS/commits" target="_blank" rel="noopener">All commits →</a>
+    </div>
+    <div>
+      <h3 class="live-heading">Open for discussion</h3>
+      <ul class="live-list" id="issueList"></ul>
+      <a class="community-link" href="https://github.com/Debkumar-Baksi/PROJECT_PROMETHEUS/issues/new" target="_blank" rel="noopener">Start one →</a>
+    </div>
   </div>
 </section>
 
@@ -442,7 +486,7 @@
     No credit card. No cloud account. Just a computer and curiosity.
   </p>
   <div class="cta-actions">
-    <a href="#docs" class="btn-white" onclick="showDoc('install')">
+    <a href="/docs/" class="btn-white">
       Read the Docs
     </a>
     <a href="https://github.com/Debkumar-Baksi/PROJECT_PROMETHEUS" class="btn-ghost-white">
@@ -451,6 +495,8 @@
     </a>
   </div>
 </div>
+
+</main>
 
 <!-- FOOTER -->
 <footer>
@@ -474,10 +520,10 @@
   <div>
     <div class="footer-col-title">Project</div>
     <ul class="footer-links">
-      <li><a href="#about">Mission</a></li>
-      <li><a href="#repositories">Repositories</a></li>
-      <li><a href="#contribute">Contribute</a></li>
-      <li><a href="#community">Community</a></li>
+      <li><a href="/#about">Mission</a></li>
+      <li><a href="/#ecosystem">Ecosystem</a></li>
+      <li><a href="/#contribute">Contribute</a></li>
+      <li><a href="/#community">Community</a></li>
     </ul>
   </div>
 
@@ -485,8 +531,8 @@
     <div class="footer-col-title">Resources</div>
     <ul class="footer-links">
       <li><a href="https://github.com/Debkumar-Baksi/PROJECT_PROMETHEUS">GitHub</a></li>
-      <li><a href="#repositories">Source Code</a></li>
-      <li><a href="#">Documentation</a></li>
+      <li><a href="/docs/?page=quick-start">Quick Start</a></li>
+      <li><a href="/docs/">Documentation</a></li>
     </ul>
   </div>
 
@@ -495,66 +541,19 @@
     <ul class="footer-links">
       <li><a href="https://github.com/Debkumar-Baksi/PROJECT_PROMETHEUS/issues">Report Issues</a></li>
       <li><a href="https://github.com/Debkumar-Baksi/PROJECT_PROMETHEUS/pulls">Pull Requests</a></li>
-      <li><a href="https://github.com/Debkumar-Baksi/PROJECT_PROMETHEUS">Contribute</a></li>
+      <li><a href="/docs/?page=contributing">Contribute</a></li>
     </ul>
   </div>
 </footer>
 
-<!-- FOOTER
-<footer>
-  <div class="footer-brand">
-    <div class="logo">
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-        <path d="M12 2C12 2 8 6 8 10C8 10 6 8 6 6C6 6 3 9 3 14C3 17.87 7.13 21 12 21C16.87 21 21 17.87 21 13C21 7 15 4 15 4C15 4 14 7 12 8C12 8 13 5 12 2Z"/>
-      </svg>
-      Project Prometheus
-    </div>
-    <p class="footer-tagline">Open-source AI infrastructure for researchers, students, and independent builders everywhere.</p>
-    <span class="footer-license">MIT License · Free forever</span>
-  </div>
-
-  <div>
-    <div class="footer-col-title">Product</div>
-    <ul class="footer-links">
-      <li><a href="#docs" onclick="showDoc('intro')">Documentation</a></li>
-      <li><a href="#ecosystem">Ecosystem</a></li>
-      <li><a href="#" onclick="showDoc('quickstart')">Quick Start</a></li>
-      <li><a href="#" onclick="showDoc('api')">API Reference</a></li>
-      <li><a href="#">Changelog</a></li>
-    </ul>
-  </div>
-
-  <div>
-    <div class="footer-col-title">Community</div>
-    <ul class="footer-links">
-      <li><a href="https://github.com/Debkumar-Baksi/PROJECT_PROMETHEUS">GitHub</a></li>
-      <li><a href="#">Discord</a></li>
-      <li><a href="#">Blog</a></li>
-      <li><a href="#">Newsletter</a></li>
-      <li><a href="#">Governance</a></li>
-    </ul>
-  </div>
-
-  <div>
-    <div class="footer-col-title">Research</div>
-    <ul class="footer-links">
-      <li><a href="#">arXiv Papers</a></li>
-      <li><a href="#">Model Zoo</a></li>
-      <li><a href="#">Benchmarks</a></li>
-      <li><a href="#">Datasets</a></li>
-      <li><a href="#">Contributing</a></li>
-    </ul>
-  </div>
-</footer> -->
-
 <div class="footer-bottom">
   <span class="footer-copy">© 2026 Project Prometheus — Open Source</span>
-  <a href="#" class="footer-gh">
+  <a href="https://github.com/Debkumar-Baksi/PROJECT_PROMETHEUS" class="footer-gh">
     <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
     Debkumar-Baksi/PROJECT_PROMETHEUS
   </a>
 </div>
 
-<script src="js/main.js"></script>
+<script type="module" src="/js/main.js"></script>
 </body>
 </html>
