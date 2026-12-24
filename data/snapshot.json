@@ -1,0 +1,351 @@
+{
+ "schema": 1,
+ "generatedAt": "2026-12-24T06:39:47.934Z",
+ "repo": {
+  "sha": "b99084cb3f93d6c04a6b6c6a2177b696d35a2823",
+  "branch": "main",
+  "stars": 3,
+  "forks": 0,
+  "license": "MIT"
+ },
+ "release": null,
+ "projects": [
+  {
+   "slug": "regression",
+   "folder": "Regression",
+   "title": "Regression",
+   "description": "Compare 5 models that predict a number, such as a house price",
+   "stack": "scikit-learn",
+   "tag": "CPU",
+   "hardware": "CPU",
+   "readmePath": "Regression/README.md",
+   "files": [
+    {
+     "path": "Regression/Housing.csv",
+     "size": 29435
+    },
+    {
+     "path": "Regression/README.md",
+     "size": 2474
+    },
+    {
+     "path": "Regression/Regression.py",
+     "size": 5063
+    },
+    {
+     "path": "Regression/best_regression_model_GradientBoosting.pkl",
+     "size": 145882
+    },
+    {
+     "path": "Regression/regression_plots/actual_vs_predicted.png",
+     "size": 36557
+    },
+    {
+     "path": "Regression/regression_plots/model_comparison.png",
+     "size": 28682
+    },
+    {
+     "path": "Regression/regression_plots/residual_distribution.png",
+     "size": 30448
+    },
+    {
+     "path": "Regression/regression_plots/residuals_vs_predictions.png",
+     "size": 28127
+    }
+   ]
+  },
+  {
+   "slug": "classification",
+   "folder": "Classification",
+   "title": "Classification",
+   "description": "Compare 4 models that predict a category, such as heart disease",
+   "stack": "scikit-learn",
+   "tag": "CPU",
+   "hardware": "CPU",
+   "readmePath": "Classification/README.md",
+   "files": [
+    {
+     "path": "Classification/Heart_Disease_Prediction.csv",
+     "size": 11658
+    },
+    {
+     "path": "Classification/README.md",
+     "size": 2949
+    },
+    {
+     "path": "Classification/best_classification_model_LogisticRegression.pkl",
+     "size": 3165
+    },
+    {
+     "path": "Classification/classification.py",
+     "size": 5571
+    },
+    {
+     "path": "Classification/classification_plots/accuracy_comparison.png",
+     "size": 31179
+    },
+    {
+     "path": "Classification/classification_plots/confusion_matrix.png",
+     "size": 18167
+    },
+    {
+     "path": "Classification/classification_plots/model_comparison.png",
+     "size": 29690
+    }
+   ]
+  },
+  {
+   "slug": "neural-network-from-scratch",
+   "folder": "Neural_Network_From_Scratch",
+   "title": "Neural Network From Scratch",
+   "description": "Write backpropagation and the Adam optimizer by hand",
+   "stack": "NumPy",
+   "tag": "CPU",
+   "hardware": "CPU",
+   "readmePath": "Neural_Network_From_Scratch/README.md",
+   "files": [
+    {
+     "path": "Neural_Network_From_Scratch/README.md",
+     "size": 2942
+    },
+    {
+     "path": "Neural_Network_From_Scratch/digits_model.npz",
+     "size": 54034
+    },
+    {
+     "path": "Neural_Network_From_Scratch/neural_network.py",
+     "size": 9121
+    },
+    {
+     "path": "Neural_Network_From_Scratch/neural_network_plots/confusion_matrix.png",
+     "size": 38108
+    },
+    {
+     "path": "Neural_Network_From_Scratch/neural_network_plots/loss_curve.png",
+     "size": 30714
+    },
+    {
+     "path": "Neural_Network_From_Scratch/neural_network_plots/sample_predictions.png",
+     "size": 14245
+    },
+    {
+     "path": "Neural_Network_From_Scratch/requirements.txt",
+     "size": 30
+    }
+   ]
+  },
+  {
+   "slug": "rag-basic",
+   "folder": "RAG_Basic",
+   "title": "Basic RAG",
+   "description": "Answer questions from your own text with a local model",
+   "stack": "Ollama",
+   "tag": "CPU or GPU",
+   "hardware": "CPU or GPU",
+   "readmePath": null,
+   "files": [
+    {
+     "path": "RAG_Basic/data.txt",
+     "size": 22657
+    },
+    {
+     "path": "RAG_Basic/rag.py",
+     "size": 2472
+    }
+   ]
+  },
+  {
+   "slug": "finetune",
+   "folder": "Finetune",
+   "title": "Fine-Tuning",
+   "description": "Adapt GPT-2 to a new dataset, then chat with it",
+   "stack": "Transformers",
+   "tag": "GPU recommended",
+   "hardware": "GPU recommended",
+   "readmePath": "Finetune/README.md",
+   "files": [
+    {
+     "path": "Finetune/README.md",
+     "size": 4418
+    },
+    {
+     "path": "Finetune/finetune.py",
+     "size": 1889
+    }
+   ]
+  },
+  {
+   "slug": "train-your-llm",
+   "folder": "Train_Your_LLM",
+   "title": "Train Your LLM",
+   "description": "Build a tokenizer and a GPT-style model, then train it",
+   "stack": "PyTorch",
+   "tag": "GPU recommended",
+   "hardware": "GPU recommended",
+   "readmePath": "Train_Your_LLM/README.md",
+   "files": [
+    {
+     "path": "Train_Your_LLM/README.md",
+     "size": 7799
+    },
+    {
+     "path": "Train_Your_LLM/llm.ipynb",
+     "size": 23213
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "slug": "overview",
+   "title": "Overview",
+   "group": "Guide",
+   "path": "README.md",
+   "markdown": "PROJECT PROMETHEUS is an open-source collection of AI and machine learning projects for students, hobbyists and developers. Each folder stands on its own, from classic models on a CSV file to a GPT-style language model built from scratch."
+  },
+  {
+   "slug": "projects",
+   "title": "Projects",
+   "group": "Guide",
+   "path": "README.md",
+   "markdown": "| Project | What you'll learn | Built with | Runs on |\n|:--|:--|:--|:--|\n| 📈 **[Regression](Regression/)** | Compare 5 models that predict a number, such as a house price | scikit-learn | CPU |\n| 🩺 **[Classification](Classification/)** | Compare 4 models that predict a category, such as heart disease | scikit-learn | CPU |\n| 🧠 **[Neural Network From Scratch](Neural_Network_From_Scratch/)** | Write backpropagation and the Adam optimizer by hand | NumPy | CPU |\n| 🔎 **[Basic RAG](RAG_Basic/)** | Answer questions from your own text with a local model | Ollama | CPU or GPU |\n| 🎯 **[Fine-Tuning](Finetune/)** | Adapt GPT-2 to a new dataset, then chat with it | Transformers | GPU recommended |\n| 🏗️ **[Train Your LLM](Train_Your_LLM/)** | Build a tokenizer and a GPT-style model, then train it | PyTorch | GPU recommended |"
+  },
+  {
+   "slug": "quick-start",
+   "title": "Quick start",
+   "group": "Guide",
+   "path": "README.md",
+   "markdown": "Get the code:\n\n```bash\ngit clone https://github.com/Debkumar-Baksi/PROJECT_PROMETHEUS.git\ncd PROJECT_PROMETHEUS\n```\n\nNew here? Start with the neural network. It needs no GPU, no account and no dataset download:\n\n```bash\ncd Neural_Network_From_Scratch\npip install -r requirements.txt\npython neural_network.py\n```\n\n<details>\n<summary><b>📈 Regression</b></summary>\n<br>\n\n```bash\ncd Regression\npip install pandas numpy scikit-learn matplotlib seaborn\npython Regression.py\n```\n\nWhen asked, enter `Housing.csv` as the file and `price` as the target column.\n\n</details>\n\n<details>\n<summary><b>🩺 Classification</b></summary>\n<br>\n\n```bash\ncd Classification\npip install pandas numpy scikit-learn matplotlib seaborn\npython classification.py\n```\n\nWhen asked, enter `Heart_Disease_Prediction.csv` as the file and `Heart Disease` as the target column.\n\n</details>\n\n<details>\n<summary><b>🔎 Basic RAG</b></summary>\n<br>\n\nNeeds Python 3.12 or newer, and [Ollama](https://ollama.com) installed and running.\n\n```bash\ncd RAG_Basic\npip install ollama\nollama pull all-minilm:latest\nollama pull ibm/granite3.1-moe:1b\npython rag.py\n```\n\nThe sample data is a list of cat facts. Replace `data.txt` with your own text, one fact per line.\n\n</details>\n\n<details>\n<summary><b>🎯 Fine-Tuning</b></summary>\n<br>\n\n```bash\ncd Finetune\npip install torch transformers datasets accelerate\npython finetune.py\n```\n\nThe model and dataset are set near the top of `finetune.py`. Type `exit` to leave the chat.\n\n</details>\n\n<details>\n<summary><b>🏗️ Train Your LLM</b></summary>\n<br>\n\n```bash\ncd Train_Your_LLM\npip install notebook torch numpy transformers datasets tokenizers wandb tqdm matplotlib\njupyter notebook llm.ipynb\n```\n\nRun the cells from top to bottom. The notebook logs to [Weights & Biases](https://wandb.ai). To run it without an account, set the environment variable `WANDB_MODE=offline` before you start Jupyter.\n\n</details>"
+  },
+  {
+   "slug": "results",
+   "title": "Results",
+   "group": "Guide",
+   "path": "README.md",
+   "markdown": "These come from the runs saved in this repository.\n\n| Project | Result |\n|:--|:--|\n| Classification | 85.2% test accuracy on heart disease (54 patients) |\n| Neural Network From Scratch | 97.8% test accuracy on handwritten digits (270 images) |\n| Train Your LLM | Validation perplexity of 226 after 5 epochs, with 9.8M parameters |\n\n<div align=\"center\">\n<table>\n<tr>\n<td align=\"center\" width=\"50%\"><img src=\"Neural_Network_From_Scratch/neural_network_plots/sample_predictions.png\" alt=\"Ten handwritten digits with the predicted and true labels\"><br><sub><b>Neural network:</b> digit predictions</sub></td>\n<td align=\"center\" width=\"50%\"><img src=\"Regression/regression_plots/actual_vs_predicted.png\" alt=\"Scatter plot of actual and predicted house prices\"><br><sub><b>Regression:</b> actual and predicted house prices</sub></td>\n</tr>\n</table>\n</div>\n\n> [!NOTE]\n> These are learning projects. The heart disease model is not medical advice, and the language model is far too small to be a useful assistant."
+  },
+  {
+   "slug": "learning-path",
+   "title": "Learning path",
+   "group": "Guide",
+   "path": "README.md",
+   "markdown": "```mermaid\nflowchart LR\n    A[Regression] --> B[Classification]\n    B --> C[Neural Network<br>From Scratch]\n    C --> D[Train Your LLM]\n    D --> E[Fine-Tuning]\n    E --> F[Basic RAG]\n```\n\nFollow it in order, or jump to whatever interests you. No project depends on another."
+  },
+  {
+   "slug": "contributing",
+   "title": "Contributing",
+   "group": "Guide",
+   "path": "README.md",
+   "markdown": "Contributions of every size are welcome: code, documentation, bug reports, tutorials and ideas.\n\n1. Fork the repository.\n2. Create a branch: `git checkout -b my-change`\n3. Make your changes.\n4. Open a pull request.\n\n**Adding a project?** Give it its own folder with a README, list what it needs to run, and only report results from real runs.\n\nFound a bug or have an idea? [Open an issue](https://github.com/Debkumar-Baksi/PROJECT_PROMETHEUS/issues)."
+  },
+  {
+   "slug": "principles",
+   "title": "Principles",
+   "group": "Guide",
+   "path": "README.md",
+   "markdown": "- **Open by default.** Code, experiments and results are public.\n- **Learn by building.** The best way to understand AI is to build it.\n- **Reproducible.** Others should be able to run it and check the claims.\n- **Accessible.** You don't need a PhD or a data center to start.\n\n<details>\n<summary><b>Why \"Prometheus\"?</b></summary>\n<br>\n\nIn Greek mythology, Prometheus stole fire from the gods and gave it to humanity. Fire stood for knowledge, technology and progress. This project has the same idea: the fire of AI should belong to everyone.\n\n</details>"
+  },
+  {
+   "slug": "license",
+   "title": "License",
+   "group": "Guide",
+   "path": "README.md",
+   "markdown": "Released under the [MIT License](LICENSE).\n\n<div align=\"center\">\n<br>\n\n**If this helped you learn something, consider giving it a ⭐**\n\n</div>"
+  },
+  {
+   "slug": "regression",
+   "title": "Regression",
+   "group": "Projects",
+   "path": "Regression/README.md",
+   "project": "regression",
+   "markdown": "# Regression Model Training Script\n\nThis repository contains a regression training script built in Python for loading a CSV dataset, automatically preprocessing features, training several regression models, and saving the best model.\n\n## What it does\n\n- Loads a dataset from a CSV file.\n- Displays available columns and prompts for a target column.\n- Automatically detects numeric and categorical features.\n- Builds preprocessing pipelines for numeric and categorical data.\n- Trains multiple regression models:\n  - `LinearRegression`\n  - `Ridge`\n  - `Lasso`\n  - `RandomForestRegressor`\n  - `GradientBoostingRegressor`\n- Evaluates each model with R², MAE, and RMSE.\n- Saves the best-performing model to a pickle file.\n- Loads the saved model and evaluates it again.\n- Generates diagnostic plots in the `regression_plots/` folder:\n  - actual vs predicted\n  - residual distribution\n  - residuals vs predictions\n  - model comparison (R²)\n\n## Requirements\n\n- Python 3.8+\n- pandas\n- numpy\n- scikit-learn\n- matplotlib\n- seaborn\n\nInstall dependencies with pip if needed:\n\n```bash\npip install pandas numpy scikit-learn matplotlib seaborn\n```\n\n## Usage\n\n1. Open a terminal in the `Regression` folder.\n2. Run the script:\n\n```bash\npython Regression.py\n```\n\n3. When prompted, enter the path to your CSV file.\n4. Enter the target column name from the dataset.\n\nThe script will train models, save the best model as `best_regression_model_<ModelName>.pkl`, and create plot images in `regression_plots/`.\n\n## Example with `Housing.csv`\n\n`Housing.csv` is included in this folder. Run:\n\n```bash\npython Regression.py\n```\n\nThen enter:\n\n- CSV file path: `Housing.csv`\n- target column name: `price` (column names are case-sensitive)\n\nThe script will automatically detect numeric and categorical features, train the models, and save the best one.\n\n## Output files\n\n- `best_regression_model_<ModelName>.pkl` — saved best pipeline model\n- `regression_plots/actual_vs_predicted.png`\n- `regression_plots/residual_distribution.png`\n- `regression_plots/residuals_vs_predictions.png`\n- `regression_plots/model_comparison.png`\n\n## Notes\n\n- The script uses median imputation for numeric features and most frequent imputation for categorical features.\n- One-hot encoding is applied to categorical columns.\n- The training/test split is fixed with `random_state=42`.\n\nIf you want to change the target column or CSV path, update the input values at runtime or modify the script to use hard-coded file paths."
+  },
+  {
+   "slug": "classification",
+   "title": "Classification",
+   "group": "Projects",
+   "path": "Classification/README.md",
+   "project": "classification",
+   "markdown": "# Classification Model Training Script\n\nThis repository contains a classification training script (`classification.py`) that loads a CSV dataset, automatically preprocesses features, trains several classification models, and saves the best model.\n\n**What it does**\n\n- Loads a dataset from a CSV file.\n- Displays available columns and prompts for a target column.\n- Automatically detects numeric and categorical features.\n- Builds preprocessing pipelines for numeric and categorical data (median imputation + scaling for numeric; most-frequent imputation + one-hot encoding for categorical).\n- Trains multiple classification models:\n  - `LogisticRegression`\n  - `RandomForestClassifier`\n  - `GradientBoostingClassifier`\n  - `SVC` (SVM)\n- Evaluates each model with Accuracy, Precision, Recall, and F1-score.\n- Saves the best-performing model to a pickle file.\n- Loads the saved model and evaluates it again.\n- Generates diagnostic plots in the `classification_plots/` folder:\n  - `confusion_matrix.png`\n  - `model_comparison.png` (F1 scores)\n  - `accuracy_comparison.png`\n\n**Requirements**\n\n- Python 3.8+\n- pandas\n- numpy\n- scikit-learn\n- matplotlib\n- seaborn\n\nInstall dependencies with pip if needed:\n\n```bash\npip install pandas numpy scikit-learn matplotlib seaborn\n```\n\n**Usage**\n\n1. Open a terminal in the `Classification` folder.\n2. Run the script:\n\n```bash\npython classification.py\n```\n\n3. When prompted, enter the path to your CSV file.\n4. Enter the target column name (the column you want to predict).\n\nThe script will train the models, save the best model as `best_classification_model_<ModelName>.pkl`, and create plot images in `classification_plots/`.\n\n**Example with `Heart_Disease_Prediction.csv`**\n\n`Heart_Disease_Prediction.csv` is included in this folder. Run:\n\n```bash\npython classification.py\n```\n\nThen enter:\n\n- CSV file path: `Heart_Disease_Prediction.csv`\n- target column name: `Heart Disease` (column names are case-sensitive)\n\nThe script will automatically detect numeric and categorical features, train models, and save the best one.\n\n**Output files**\n\n- `best_classification_model_<ModelName>.pkl` — saved best pipeline model\n- `classification_plots/confusion_matrix.png`\n- `classification_plots/model_comparison.png`\n- `classification_plots/accuracy_comparison.png`\n\n**Notes**\n\n- Numeric features: median imputation + `StandardScaler`.\n- Categorical features: most-frequent imputation + one-hot encoding (`OneHotEncoder(handle_unknown='ignore')`).\n- Training/test split uses `random_state=42` and `stratify=y` to preserve class balance.\n- Models use basic default/hyperparameters defined in `classification.py`; tune as needed for better performance.\n- The script prints a sample of predictions for the first 5 rows and saves diagnostic plots to `classification_plots/`.\n\nIf you want to change the target column or CSV path permanently, modify the input calls in `classification.py` to use hard-coded values or arguments.\n"
+  },
+  {
+   "slug": "neural-network-from-scratch",
+   "title": "Neural Network From Scratch",
+   "group": "Projects",
+   "path": "Neural_Network_From_Scratch/README.md",
+   "project": "neural-network-from-scratch",
+   "markdown": "# Neural Network From Scratch\n\nA neural network that recognizes handwritten digits, written in plain NumPy. There is no PyTorch or TensorFlow: the layers, backpropagation and optimizer are all in `neural_network.py`, short enough to read in one sitting.\n\nIt runs on a CPU, and the dataset ships with scikit-learn, so there is nothing else to download.\n\n## What it does\n\n- Loads the scikit-learn digits dataset (1,797 images, 8x8 pixels, 10 classes).\n- Splits it into 70% train, 15% validation and 15% test.\n- Checks backpropagation against numerical gradients before training.\n- Trains a `64 -> 64 -> 32 -> 10` network with mini-batches.\n- Saves the epoch with the lowest validation loss.\n- Evaluates that model on the test set and saves plots.\n\n## What is implemented by hand\n\n| Part | Where |\n|---|---|\n| Fully connected layer, forward and backward | `Linear` |\n| ReLU activation | `ReLU` |\n| Softmax and cross-entropy loss | `softmax`, `cross_entropy` |\n| Adam optimizer with weight decay | `Adam` |\n| Gradient checking | `gradient_check` |\n| Training loop | `train` |\n\nscikit-learn is only used to load and split the data. Matplotlib draws the plots.\n\n## Usage\n\n```bash\ncd Neural_Network_From_Scratch\npip install -r requirements.txt\npython neural_network.py\n```\n\n## Results\n\nFrom a real run with the default settings (seed 42, Python 3.14):\n\n```\nGradient check, largest relative error: 4.96e-09\nParameters: 6570\n\nEpoch   1 | train loss 1.8192 | val loss 1.8446 | val accuracy 0.4963\nEpoch  10 | train loss 0.1246 | val loss 0.1871 | val accuracy 0.9481\nEpoch  40 | train loss 0.0108 | val loss 0.1100 | val accuracy 0.9630\n\nTest loss: 0.0696\nTest accuracy: 0.9778\n```\n\nThe test set has only 270 images, so expect accuracy to move by a point or two if you change the seed.\n\n![Loss curve](neural_network_plots/loss_curve.png)\n![Sample predictions](neural_network_plots/sample_predictions.png)\n\n## Use the trained model\n\nRun this from the project folder:\n\n```python\nfrom sklearn.datasets import load_digits\nfrom neural_network import NeuralNetwork\n\nmodel = NeuralNetwork([64, 64, 32, 10])\nmodel.load(\"digits_model.npz\")\n\ndigits = load_digits()\nprint(model.predict(digits.data[:5] / 16.0))\nprint(digits.target[:5])\n```\n\nInputs must be 8x8 images flattened to 64 values and scaled to the range 0 to 1, with bright strokes on a dark background.\n\n## Output files\n\n- `digits_model.npz`: trained weights\n- `neural_network_plots/loss_curve.png`\n- `neural_network_plots/confusion_matrix.png`\n- `neural_network_plots/sample_predictions.png`\n\n## Things to try\n\nThe settings are at the top of `neural_network.py`.\n\n- Change `HIDDEN_SIZES` to `[]` and see how far a purely linear model gets.\n- Raise `LEARNING_RATE` to `0.1` and watch the loss curve.\n- Replace `Adam` with plain gradient descent.\n- Break a `backward` method on purpose and see the gradient check catch it.\n- Add a `Tanh` or `Dropout` layer.\n\n## License\n\nMIT, see [LICENSE](../LICENSE).\n"
+  },
+  {
+   "slug": "rag-basic",
+   "title": "Basic RAG",
+   "group": "Projects",
+   "path": "RAG_Basic/",
+   "project": "rag-basic",
+   "markdown": ""
+  },
+  {
+   "slug": "finetune",
+   "title": "Fine-Tuning",
+   "group": "Projects",
+   "path": "Finetune/README.md",
+   "project": "finetune",
+   "markdown": "# Fine-tuning LLM Script\n\nThis repository contains a fine-tuning script (`finetune.py`) that loads a pre-trained language model from Hugging Face, fine-tunes it on a custom text dataset, and provides an interactive inference interface.\n\n**What it does**\n\n- Loads a pre-trained language model (GPT-2 by default) and its tokenizer from Hugging Face.\n- Automatically detects GPU availability and uses CUDA if available, otherwise falls back to CPU.\n- Loads a text dataset from Hugging Face (TinyChat by default).\n- Tokenizes the entire dataset with a maximum length of 1024 tokens.\n- Sets up a data collator for language modeling without masked language modeling (MLM).\n- Fine-tunes the model using the Hugging Face `Trainer` API with configurable hyperparameters.\n- Saves the fine-tuned model and tokenizer to disk.\n- Loads the saved model and runs an interactive inference loop where users can ask questions and receive AI-generated responses.\n- Supports sampling-based text generation with configurable temperature and top-p parameters.\n\n**Requirements**\n\n- Python 3 (a version supported by current PyTorch and Transformers)\n- torch\n- transformers\n- datasets\n- accelerate (needed by `Trainer`)\n\nInstall dependencies with pip:\n\n```bash\npip install torch transformers datasets accelerate\n```\n\nFor GPU training, install the PyTorch build that matches your CUDA version. The [PyTorch install page](https://pytorch.org/get-started/locally/) gives the right command.\n\n**Usage**\n\n1. Open a terminal in the Finetune folder.\n2. (Optional) Modify the MODEL and dataset variables in `finetune.py`:\n   - `MODEL`: Change to any Hugging Face model ID (e.g., `\"openai-community/gpt2\"`, `\"meta-llama/Llama-2-7b\"`)\n   - `ds = load_dataset(...)`: Change to your desired text dataset from Hugging Face\n\n3. Run the script:\n\n```bash\npython finetune.py\n```\n\n4. The script will:\n   - Fine-tune the model on the dataset (1 epoch by default)\n   - Save the model and tokenizer to `./my_model/`\n   - Enter an interactive inference loop\n\n5. In the interactive loop:\n   - Type your question/prompt at the `You: ` prompt\n   - The model will generate a response\n   - Type `exit` to quit\n\n**Example**\n\n```\nYou: What do you like to do?\nAI: <the model's reply>\n\nYou: exit\n```\n\nGPT-2 is a small model, so expect short, simple replies that are often wrong.\n\n**Output files**\n\n- `./my_model/` — Directory containing the fine-tuned model and tokenizer\n  - `model.safetensors` — Fine-tuned model weights\n  - `config.json` — Model configuration\n  - `tokenizer.json` — Tokenizer vocabulary and merging rules\n  - `checkpoint-<step>/` — Checkpoint saved at the end of the epoch, including the training state\n\n**Notes**\n\n- **GPU vs CPU**: The script automatically uses CUDA if available. Training on CPU will be significantly slower. Training time depends on your hardware and the size of the dataset.\n- **Model Customization**: Change the `MODEL` variable to fine-tune different pre-trained models (e.g., Llama 2, Mistral, Falcon).\n- **Dataset Customization**: The script uses the \"starhopp3r/TinyChat\" dataset by default. A replacement needs a `train` split and a `text` column. Some datasets also need a configuration name, for example `load_dataset(\"wikitext\", \"wikitext-2-raw-v1\")`.\n- **Batch Size & Epochs**: Adjust `per_device_train_batch_size` and `num_train_epochs` in the `TrainingArguments` based on your GPU memory and desired training duration.\n- **Max Length**: The tokenizer truncates sequences to 1024 tokens. Adjust `max_length=1024` in the `tokenize()` function for shorter sequences. 1024 is the most GPT-2 supports.\n- **Generation Parameters**:\n  - `max_new_tokens=100` — Maximum length of generated text\n  - `temperature=0.7` — Controls randomness (higher = more diverse, lower = more deterministic)\n  - `top_p=0.9` — Nucleus sampling parameter (0.9 = keep top 90% probability mass)\n- **Prompt Format**: The script uses the `[INST]` format. Modify the `prompt` variable to use different prompt formats if fine-tuning on instruction-following datasets.\n- **FP16 Training**: Half-precision training is automatically enabled on GPU to reduce memory usage and speed up training.\n- **Data Removal**: The script removes original columns after tokenization to save memory. Original text is not retained.\n\nIf you want to change the model, dataset, or hyperparameters permanently, modify the corresponding variables in `finetune.py`.\n"
+  },
+  {
+   "slug": "train-your-llm",
+   "title": "Train Your LLM",
+   "group": "Projects",
+   "path": "Train_Your_LLM/README.md",
+   "project": "train-your-llm",
+   "markdown": "# Train Your LLM\n\nA practical guide and implementation for training a custom GPT-like Large Language Model from scratch using PyTorch.\n\n## What It Is\n\nThis repository contains a complete end-to-end pipeline for building and training a custom transformer-based language model. It implements:\n\n- **Custom Tokenizer**: A ByteLevelBPE tokenizer trained on WikiText-2 dataset\n- **Transformer Architecture**: From-scratch implementation of:\n  - Multi-head attention\n  - Positional embeddings\n  - Transformer blocks with feed-forward networks\n  - Layer normalization and residual connections\n- **Training Loop**: Full training pipeline with loss tracking and checkpointing\n- **Evaluation**: Perplexity calculation on validation data\n- **Text Generation**: Sampling-based text generation with temperature and top-k filtering\n\n## Why It Is\n\nThis project demonstrates:\n\n1. **Learning Resource**: Understand how modern LLMs work by implementing core components from scratch\n2. **Hands-On Practice**: See the complete workflow from data preparation to inference\n3. **Customization**: Use as a foundation for experimenting with different architectures, hyperparameters, and datasets\n4. **Production Patterns**: Learn best practices like checkpointing, progress tracking, and evaluation metrics\n\n## How to Use It\n\n### Prerequisites\n\n- Python 3.8+\n- GPU recommended (CUDA support for faster training)\n- Weights & Biases account for experiment tracking. To run without one, set the environment variable `WANDB_MODE=offline` before you start Jupyter\n\n### Setup\n\n1. **Install dependencies**:\n   ```bash\n   uv pip install torch numpy transformers datasets tokenizers wandb tqdm matplotlib\n   ```\n\n2. **Run the notebook**:\n   - Open `llm.ipynb` in Jupyter/VS Code\n   - Execute cells sequentially from top to bottom\n\n### Execution Steps\n\nThe notebook is divided into these sections:\n\n**Setup** (first three cells): Install and import the dependencies\n\n**Data**: Load the WikiText-2 dataset\n- Downloads the training and validation splits\n- Prints the training set size and a sample\n\n**Building a Tokenizer**: Train the ByteLevelBPE tokenizer\n- Creates a vocabulary of 30,000 tokens\n- Saves the tokenizer to the `tokenizer/` directory\n\n**Processing the Dataset**: Tokenize the entire dataset\n- Pads and truncates sequences to `max_length=128` tokens\n- Converts to PyTorch format\n\n**Model Architecture**: Define and create the model\n- `AttentionHead`: Single attention head\n- `MultiHeadAttention`: Combines multiple heads\n- `FeedForward`: MLP sublayer\n- `TransformerBlock`: Combines attention + feedforward with residuals\n- `SimpleLLM`: Full model with embedding layers\n- Default config: 256 hidden size, 4 layers, 4 attention heads\n\n**Training Your LLM**: Train the model\n- Trains for 5 epochs on the training data\n- Logs metrics to Weights & Biases\n- Saves a checkpoint after each epoch\n- Saves the final model as `simple_llm_final.pt`\n\n**Evaluation and Fine-Tuning**: Evaluate on the validation set\n- Calculates perplexity (lower is better)\n- Logs to Weights & Biases\n\n**Text Generation**: Generate text from prompts\n- Uses temperature control (higher = more random)\n- Uses top-k sampling to drop unlikely tokens\n- Applies a repetition penalty to tokens already seen\n\n## What Output to Expect\n\nThese numbers come from the run saved in `llm.ipynb`. Yours will differ slightly because no random seed is set.\n\n### Training Phase\n```\nEpoch 1 loss: 6.4358\nEpoch 2 loss: 5.6403\nEpoch 3 loss: 5.2342\nEpoch 4 loss: 4.9229\nEpoch 5 loss: 4.6704\n```\n\n**Checkpoint files created**:\n- `model_checkpoint_epoch_1.pt`\n- `model_checkpoint_epoch_2.pt`\n- ... (one per epoch)\n- `simple_llm_final.pt` (final trained model)\n\n### Evaluation Phase\n```\nValidation perplexity: 226.31\n```\n\nPerplexity measures how well the model predicts the next token. Lower values indicate better performance.\n\n### Generated Text Example\n```\nPrompt: welcome to the world\nGenerated: welcome to the world have a stay @-@ team in 2008 , was introduced by English University , the first @-@ year @-@ old school and other clubs in 2010 for an international club named the National League Cup at New York City ...\n```\n\nThe model picks up the style of Wikipedia text, but the sentences don't make sense. That is expected for a small model trained on a small dataset. The `@-@` marks come from the formatting of WikiText-2.\n\n### Model Information\n```\nModel parameters: 9821696\n```\n\n## How to Use the Output\n\n### Model Checkpoints\n\n**Load a checkpoint**:\n```python\ncheckpoint = torch.load(\"simple_llm_final.pt\")\nmodel.load_state_dict(checkpoint)\nmodel.eval()\n```\n\n**For inference/generation**:\n```python\nprompt = \"Your prompt here\"\ngenerated_text = generate_text(model, tokenizer, prompt, max_length=100)\nprint(generated_text)\n```\n\n### Text Generation Parameters\n\nAdjust these in the `generate_text()` call:\n- `max_length`: Number of new tokens to generate (default: 100). The prompt and new tokens together must fit in 128 tokens, the model's `max_position_embeddings`\n- `temperature`: Controls randomness (0.5 = more predictable, 1.0 = normal, 2.0 = very random)\n\nThe number of top candidates to sample from is set by `top_k = 50` inside the `generate_text()` function.\n\n**Examples**:\n```python\n# Conservative, coherent output\ngenerate_text(model, tokenizer, \"The future of AI\", max_length=100, temperature=0.7)\n\n# Creative, diverse output\ngenerate_text(model, tokenizer, \"Once upon a time\", max_length=100, temperature=1.5)\n```\n\n### Weights & Biases Dashboard\n\nIf using wandb, visit https://wandb.ai to:\n- Compare training curves across runs\n- Track perplexity metrics\n- Export data for analysis\n- Compare different hyperparameter settings\n\n### Fine-tuning the Model\n\nTo adapt the trained model to your domain:\n```python\n# Load trained weights\nmodel.load_state_dict(torch.load(\"simple_llm_final.pt\"))\n\n# Continue training on custom data with lower learning rate\noptimizer = AdamW(model.parameters(), lr=1e-5)\n# Run training loop again with your dataset\n```\n\n## Configuration & Customization\n\nEdit these parameters in the cell that creates `GPTConfig`, at the end of the Model Architecture section:\n\n```python\nconfig = GPTConfig(\n    vocab_size=30000,           # Tokenizer vocabulary size\n    hidden_size=256,            # Embedding & model dimension\n    num_hidden_layers=4,        # Number of transformer blocks\n    num_attention_heads=4,      # Attention heads per layer\n    intermediate_size=512,      # FFN hidden size\n    max_position_embeddings=128 # Max sequence length\n)\n```\n\n- **Larger models**: Increase `hidden_size`, `num_hidden_layers`, `intermediate_size`\n- **Faster training**: Decrease any of the above, or reduce `num_epochs`\n- **Better performance**: Increase everything (requires more GPU memory)\n\n## Troubleshooting\n\n**Out of memory errors**: Reduce `hidden_size`, `intermediate_size`, or batch size (`batch_size=16` in the training cell)\n\n**Slow training**: Ensure CUDA is available (`torch.cuda.is_available()` should return True)\n\n**Poor generation quality**: Train for more epochs, use a larger model, or use lower temperature\n\n## Project Structure\n\n```\nTrain_Your_LLM/\n├── llm.ipynb                    # Main notebook with full pipeline\n├── tokenizer/                   # Generated tokenizer files\n│   └── tokenizer.json\n├── model_checkpoint_epoch_*.pt  # Epoch checkpoints\n├── simple_llm_final.pt          # Final trained model\n└── README.md                    # This file\n```\n\n## Next Steps\n\n1. **Experiment**: Try different architectures or datasets\n2. **Scale**: Train on larger datasets or increase model size\n3. **Deploy**: Save the model and create an inference API\n4. **Optimize**: Implement mixed precision training or quantization\n5. **Compare**: Benchmark against existing models like GPT-2\n\n"
+  }
+ ],
+ "contributors": [
+  {
+   "login": "Debkumar-Baksi",
+   "avatar": "https://avatars.githubusercontent.com/u/95866688?v=4",
+   "url": "https://github.com/Debkumar-Baksi",
+   "commits": 12
+  }
+ ],
+ "commits": [
+  {
+   "message": "Redesign root README, correct project READMEs, clean notebook outputs",
+   "author": "Debkumar-Baksi",
+   "date": "2026-12-24T06:28:24Z",
+   "url": "https://github.com/Debkumar-Baksi/PROJECT_PROMETHEUS/commit/b99084cb3f93d6c04a6b6c6a2177b696d35a2823"
+  },
+  {
+   "message": "Add neural network from scratch in NumPy",
+   "author": "Debkumar-Baksi",
+   "date": "2026-12-24T06:25:19Z",
+   "url": "https://github.com/Debkumar-Baksi/PROJECT_PROMETHEUS/commit/fd4e396cc08dc794b3af1d69a80dd2b4fe63c772"
+  },
+  {
+   "message": "Finetune after a decade lol",
+   "author": "Debkumar-Baksi",
+   "date": "2026-08-16T13:43:28Z",
+   "url": "https://github.com/Debkumar-Baksi/PROJECT_PROMETHEUS/commit/2ad05baba1374bfc6332d792170fba1e39622cab"
+  },
+  {
+   "message": "README added",
+   "author": "Debkumar-Baksi",
+   "date": "2026-06-12T16:10:56Z",
+   "url": "https://github.com/Debkumar-Baksi/PROJECT_PROMETHEUS/commit/d5f6ecbeadc2529d40850a8e38841f600bd22302"
+  },
+  {
+   "message": "classification cml added",
+   "author": "Debkumar-Baksi",
+   "date": "2026-06-12T16:01:15Z",
+   "url": "https://github.com/Debkumar-Baksi/PROJECT_PROMETHEUS/commit/27269a0f1a240de62ad0b66b43732973261886e7"
+  },
+  {
+   "message": "uncesessary comments deleted",
+   "author": "Debkumar-Baksi",
+   "date": "2026-06-07T03:27:48Z",
+   "url": "https://github.com/Debkumar-Baksi/PROJECT_PROMETHEUS/commit/1891e05f05b7851c89fcd9d3670f497fc183640d"
+  }
+ ],
+ "issues": []
+}
