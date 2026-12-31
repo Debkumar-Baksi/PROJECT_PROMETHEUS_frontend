@@ -29,3 +29,5 @@ node scripts/snapshot.mjs     # refresh the offline copy
 ```
 
 `js/vendor` holds [marked](https://github.com/markedjs/marked) (MIT) and [DOMPurify](https://github.com/cure53/DOMPurify) (Apache 2.0 or MPL 2.0).
+
+Read more in [docs/GUIDE.md](docs/GUIDE.md).
